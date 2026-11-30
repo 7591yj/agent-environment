@@ -12,6 +12,10 @@ let
   t3code = import ../pkgs/t3code.nix {
     inherit pkgs;
   };
+  modernWebGuidance = pkgs.writeShellScriptBin "modern-web-guidance" ''
+    export DISABLE_TELEMETRY=1
+    exec ${lib.getExe' pkgs.nodejs-slim "node"} ${self.sources.modern-web-guidance}/skills/modern-web-guidance/modern-web.mjs "$@"
+  '';
   codingAgentPackages = [
     piPackage
     llmAgentPackages."antigravity-cli"
@@ -80,6 +84,10 @@ in
         path = inputs.cloudflare-skills;
         subdir = "skills";
       };
+      sources.modern-web-guidance = {
+        path = self.sources.modern-web-guidance;
+        subdir = "skills";
+      };
 
       skills = {
         enableAll = false;
@@ -104,6 +112,19 @@ in
           "workers-best-practices"
           "wrangler"
         ];
+        explicit.modern-web-guidance = {
+          from = "modern-web-guidance";
+          transform =
+            { original, ... }:
+            let
+              # Drop the upstream runner instructions when using the bundled CLI.
+              sections = builtins.match "(.*)\n## Using npx / pnpx\n.*\n(## Guidelines\n.*)" original;
+            in
+            lib.replaceStrings
+              [ "directly with `npx`" "npx -y modern-web-guidance@latest " ]
+              [ "from the Nix environment" "${lib.getExe modernWebGuidance} " ]
+              (lib.concatStringsSep "\n" sections);
+        };
       };
 
       targets = {
@@ -157,7 +178,7 @@ in
       force = true;
     };
 
-    home.packages = codingAgentPackages;
+    home.packages = codingAgentPackages ++ [ modernWebGuidance ];
 
     home.activation.claudeAttribution = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
       run ${pkgs.writeShellScript "claude-attribution" ''
