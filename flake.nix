@@ -89,6 +89,9 @@
           anthropics-skills
           unslop
           ;
+        modern-web-guidance = builtins.fetchTarball (
+          builtins.fromJSON (builtins.readFile ./pkgs/modern-web-guidance-release.json)
+        );
       };
     };
 }
