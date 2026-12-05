@@ -26,11 +26,11 @@
     "anthropics-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1796166683,
-        "narHash": "sha256-px3KMfWa5pJ5FhlQPANn7wN17Fk5kKzk/SjuBwoU7iU=",
+        "lastModified": 1796405336,
+        "narHash": "sha256-nRGOpLtU+chTbXIm5j9nKTLWFhGz4I16NF3f0GAZibU=",
         "owner": "anthropics",
         "repo": "skills",
-        "rev": "6e83444ffacecd38b93d1be8381967de84a427f6",
+        "rev": "c82f95bc9d46711013adb11f692bcd915f559ce0",
         "type": "github"
       },
       "original": {
@@ -133,11 +133,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796380761,
-        "narHash": "sha256-/5NaikDXi2XhOqozcOf7BDLHET9zOaQ8QbEoOQMeh0A=",
+        "lastModified": 1796432519,
+        "narHash": "sha256-qUMu0UpxV1jgEDVpUt7viiIQmr68DDCPxWk3D3eoikM=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "34f1ce115a442f7b0ee190ae75a4dd14d3aec15d",
+        "rev": "46d44e2bae1af1af51486c1c3ec089f35ec039ca",
         "type": "github"
       },
       "original": {
@@ -224,11 +224,11 @@
     "unslop": {
       "flake": false,
       "locked": {
-        "lastModified": 1796349621,
-        "narHash": "sha256-6wOkJsopuLqWx6L+3lY41EQVU7k956MBTOnxwnrr1kg=",
+        "lastModified": 1796430985,
+        "narHash": "sha256-Oa9F469nzmigpc5btR5hNkSYQkJjaQFUlLmPorfh7k0=",
         "owner": "cursor",
         "repo": "plugins",
-        "rev": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+        "rev": "a0ddd1a6e4d568ff68fd6a7c3612192808f19c8e",
         "type": "github"
       },
       "original": {
