@@ -15,15 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: DeterminateSystems/nix-installer-action@main
-      - name: Update agent and skill inputs
-        shell: bash
-        run: |
-          skill_inputs="$(nix eval --impure --json --expr '
-            let flake = builtins.getFlake (toString ./.);
-            in builtins.attrNames (builtins.intersectAttrs flake.sources flake.inputs)
-          ' | jq -r 'join(" ")')"
-          read -r -a skill_inputs <<< "$skill_inputs"
-          nix flake update llm-agents "${skill_inputs[@]}"
+      - name: Update flake inputs
+        run: nix flake update
       - name: Update Modern Web Guidance release snapshot
         shell: bash
         run: |
