@@ -36,6 +36,10 @@
       url = "github:cursor/plugins";
       flake = false;
     };
+    emilkowalski-skills = {
+      url = "github:emilkowalski/skills";
+      flake = false;
+    };
   };
 
   outputs =

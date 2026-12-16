@@ -84,6 +84,10 @@ in
         path = inputs.cloudflare-skills;
         subdir = "skills";
       };
+      sources.emilkowalski = {
+        path = inputs.emilkowalski-skills;
+        subdir = "skills";
+      };
       sources.modern-web-guidance = {
         path = self.sources.modern-web-guidance;
         subdir = "skills";
@@ -111,6 +115,29 @@ in
           "web-perf"
           "workers-best-practices"
           "wrangler"
+          # Emil Kowalski: interface motion, gestures and design review.
+          "animate"
+          "animate-expo"
+          "animation-performance"
+          "animation-vocabulary"
+          "apple-design"
+          "ask-emil"
+          "ask-sonner"
+          "break-ui"
+          "choreograph"
+          "emil-design-eng"
+          "find-animation-opportunities"
+          "fix-layout-shift"
+          "gestures"
+          "improve-animations"
+          "interrupt-ui"
+          "learn-taste"
+          "mobile-native"
+          "pick-ui-library"
+          "prototype"
+          "remove-animations"
+          "review-animations"
+          "write-swift"
         ];
         explicit.modern-web-guidance = {
           from = "modern-web-guidance";
