@@ -39,6 +39,10 @@
       url = "github:emilkowalski/skills";
       flake = false;
     };
+    firecrawl-cli = {
+      url = "github:firecrawl/cli";
+      flake = false;
+    };
   };
 
   outputs =
@@ -51,6 +55,7 @@
       cloudflare-skills,
       anthropics-skills,
       unslop,
+      firecrawl-cli,
       ...
     }:
     let
@@ -91,6 +96,7 @@
           cloudflare-skills
           anthropics-skills
           unslop
+          firecrawl-cli
           ;
         modern-web-guidance = builtins.fetchTarball (
           builtins.fromJSON (builtins.readFile ./pkgs/modern-web-guidance-release.json)

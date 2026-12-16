@@ -88,6 +88,10 @@ in
         path = inputs.emilkowalski-skills;
         subdir = "skills";
       };
+      sources.firecrawl = {
+        path = inputs.firecrawl-cli;
+        subdir = "skills";
+      };
       sources.modern-web-guidance = {
         path = self.sources.modern-web-guidance;
         subdir = "skills";
@@ -138,6 +142,20 @@ in
           "remove-animations"
           "review-animations"
           "write-swift"
+          # Firecrawl CLI: live web, Alexandria data providers, and developer/research indexes.
+          "firecrawl"
+          "firecrawl-agent"
+          "firecrawl-alexandria"
+          "firecrawl-crawl"
+          "firecrawl-developer-index"
+          "firecrawl-download"
+          "firecrawl-interact"
+          "firecrawl-map"
+          "firecrawl-monitor"
+          "firecrawl-parse"
+          "firecrawl-research-index"
+          "firecrawl-scrape"
+          "firecrawl-search"
         ];
         explicit.modern-web-guidance = {
           from = "modern-web-guidance";
@@ -205,7 +223,10 @@ in
       force = true;
     };
 
-    home.packages = codingAgentPackages ++ [ modernWebGuidance ];
+    home.packages = codingAgentPackages ++ [
+      pkgs.firecrawl-cli
+      modernWebGuidance
+    ];
 
     home.activation.claudeAttribution = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
       run ${pkgs.writeShellScript "claude-attribution" ''
@@ -231,6 +252,9 @@ in
       ''}
     '';
 
-    home.sessionVariables.WRANGLER_NO_SKILLS_UPDATE_PROMPTS = "true";
+    home.sessionVariables = {
+      FIRECRAWL_NO_UPDATE_CHECK = "1";
+      WRANGLER_NO_SKILLS_UPDATE_PROMPTS = "true";
+    };
   };
 }

@@ -97,6 +97,22 @@
         "type": "github"
       }
     },
+    "firecrawl-cli": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797351583,
+        "narHash": "sha256-/3eztC+T6XPD16j1IGGgbF4+uICJYMugAZqTZIo+gnk=",
+        "owner": "firecrawl",
+        "repo": "cli",
+        "rev": "1cb285d67f9e801d76588acc632a256e05165060",
+        "type": "github"
+      },
+      "original": {
+        "owner": "firecrawl",
+        "repo": "cli",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": [
@@ -213,6 +229,7 @@
         "anthropics-skills": "anthropics-skills",
         "cloudflare-skills": "cloudflare-skills",
         "emilkowalski-skills": "emilkowalski-skills",
+        "firecrawl-cli": "firecrawl-cli",
         "home-manager": "home-manager",
         "llm-agents": "llm-agents",
         "nix-best-practices": "nix-best-practices",
