@@ -100,40 +100,22 @@ in
       skills = {
         enableAll = false;
         enable = [
-          "background-terminals"
           "nix-best-practices"
           "frontend-design"
-          "unslop"
-          "linear-local-first-architecture"
-          "subagents"
           "agents-sdk"
+          "cf-cli"
           "cloudflare"
-          "cloudflare-email-service"
-          "cloudflare-one"
-          "cloudflare-one-migrations"
           "durable-objects"
-          "sandbox-migrate-to-next"
-          "sandbox-next"
-          "sandbox-stable"
-          "turnstile-spin"
-          "web-perf"
           "workers-best-practices"
-          "wrangler"
-          # Emil Kowalski: interface motion, gestures and design review.
           "animate"
-          "animate-expo"
           "animation-performance"
-          "animation-vocabulary"
           "apple-design"
           "ask-emil"
-          "ask-sonner"
           "break-ui"
           "choreograph"
           "emil-design-eng"
-          "find-animation-opportunities"
           "fix-layout-shift"
           "gestures"
-          "improve-animations"
           "interrupt-ui"
           "learn-taste"
           "mobile-native"
@@ -142,48 +124,42 @@ in
           "remove-animations"
           "review-animations"
           "write-swift"
-          # Firecrawl CLI: live web, Alexandria data providers, and developer/research indexes.
+          "unslop"
           "firecrawl"
-          "firecrawl-agent"
-          "firecrawl-alexandria"
-          "firecrawl-crawl"
           "firecrawl-developer-index"
-          "firecrawl-download"
-          "firecrawl-interact"
-          "firecrawl-map"
-          "firecrawl-monitor"
-          "firecrawl-parse"
           "firecrawl-research-index"
-          "firecrawl-scrape"
-          "firecrawl-search"
         ];
-        explicit.modern-web-guidance = {
-          from = "modern-web-guidance";
-          transform =
-            { original, ... }:
-            let
-              # Drop the upstream runner instructions when using the bundled CLI.
-              sections = builtins.match "(.*)\n## Using npx / pnpx\n.*\n(## Guidelines\n.*)" original;
-            in
-            lib.replaceStrings
-              [ "directly with `npx`" "npx -y modern-web-guidance@latest " ]
-              [ "from the Nix environment" "${lib.getExe modernWebGuidance} " ]
-              (lib.concatStringsSep "\n" sections);
+        explicit = {
+          modern-web-guidance = {
+            from = "modern-web-guidance";
+            transform =
+              { original, ... }:
+              let
+                sections = builtins.match "(.*)\n## Using npx / pnpx\n.*\n(## Guidelines\n.*)" original;
+              in
+              lib.replaceStrings
+                [ "directly with `npx`" "npx -y modern-web-guidance@latest " ]
+                [ "from the Nix environment" "${lib.getExe modernWebGuidance} " ]
+                (lib.concatStringsSep "\n" sections);
+          };
+          background-terminals = {
+            from = "local";
+            agents = [ "pi" ];
+          };
+          subagents = {
+            from = "local";
+            agents = [ "pi" ];
+          };
         };
       };
 
       targets = {
         agents.enable = true;
-        antigravity = {
-          enable = true;
-          dest = "$HOME/.gemini/config/skills";
-        };
+        antigravity.enable = true;
         claude.enable = true;
         codex.enable = true;
-        pi = {
-          enable = true;
-          dest = ".pi/agent/skills";
-        };
+        opencode.enable = true;
+        pi.enable = true;
       };
     };
 

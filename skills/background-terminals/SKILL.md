@@ -24,6 +24,6 @@ After starting, continue useful work instead of polling. The terminal sends one 
 - Use `bg_status` only when current output or status is needed.
 - Use `bg_list` to inventory all tracked terminals.
 - Use `bg_kill` when a process is no longer needed or is stuck; termination continues even if the tool wait is aborted.
-- Tell the user they can open `/ps` to inspect live output and kill terminals interactively.
+- In Pi's interactive TUI, tell the user they can open `/ps` to inspect live output and kill terminals interactively; in headless/T3 Code sessions, use `bg_list`, `bg_status`, and `bg_kill` instead.
 
 Prefer meaningful titles and avoid starting duplicate servers or watchers. Full output is captured to spill files; tool and completion output shows a concise tail. Terminals are session-scoped and are stopped during shutdown or reload.

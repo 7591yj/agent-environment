@@ -18,6 +18,7 @@ import {
 } from "@earendil-works/pi-tui";
 import { Cause, Effect, Exit } from "effect";
 import { Type, type Static } from "typebox";
+import { isHostedInT3Code } from "../shared/t3-host.ts";
 import {
   ASK_USER_PARAMETER_DESCRIPTIONS,
   ASK_USER_PROMPT_GUIDELINES,
@@ -97,6 +98,8 @@ function wrapText(text: string, width: number): string[] {
 }
 
 export default function askUser(pi: ExtensionAPI) {
+  if (isHostedInT3Code()) return;
+
   pi.registerTool({
     name: "ask_user",
     label: "Ask User",
