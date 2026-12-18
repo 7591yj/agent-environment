@@ -255,11 +255,11 @@
     "unslop": {
       "flake": false,
       "locked": {
-        "lastModified": 1797464919,
-        "narHash": "sha256-l+9Ry36iEKFUydYfnSyCBfmAtDnfS8GSLvw8qjOaNY8=",
+        "lastModified": 1797560697,
+        "narHash": "sha256-bNg4VDQJ2mXpRVxzsc8egkSFus3ZIGtnVqtw/wFyyeE=",
         "owner": "cursor",
         "repo": "plugins",
-        "rev": "21fd23b108e61ccfbc99f48a07a3168dbec8e052",
+        "rev": "8519d086ddfcc39141ee186d63fb30f27e30f4fb",
         "type": "github"
       },
       "original": {
