@@ -12,9 +12,10 @@ let
   t3code = import ../pkgs/t3code.nix {
     inherit pkgs;
   };
+  modernWebGuidanceDir = "${self.sources.modern-web-guidance}/skills/modern-web-guidance";
   modernWebGuidance = pkgs.writeShellScriptBin "modern-web-guidance" ''
     export DISABLE_TELEMETRY=1
-    exec ${lib.getExe' pkgs.nodejs-slim "node"} ${self.sources.modern-web-guidance}/skills/modern-web-guidance/modern-web.mjs "$@"
+    exec ${lib.getExe' pkgs.nodejs-slim "node"} ${modernWebGuidanceDir}/modern-web.mjs "$@"
   '';
   codingAgentPackages = [
     piPackage
@@ -133,8 +134,9 @@ in
           modern-web-guidance = {
             from = "modern-web-guidance";
             transform =
-              { original, ... }:
+              _:
               let
+                original = builtins.readFile "${modernWebGuidanceDir}/SKILL.md";
                 sections = builtins.match "(.*)\n## Using npx / pnpx\n.*\n(## Guidelines\n.*)" original;
               in
               lib.replaceStrings
