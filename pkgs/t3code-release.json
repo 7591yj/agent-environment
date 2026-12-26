@@ -1,35 +1,35 @@
 {
-  "tag_name": "v0.1.17",
+  "tag_name": "v0.1.18",
   "assets": [
     {
-      "name": "T3-Code-0.1.17-arm64.zip",
-      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-arm64.zip",
-      "digest": "sha256:2cf1599e22c948f8c1a75cb3776fbb6b9f08c648ab62803cba1afc6e503e80b1"
+      "name": "T3-Code-0.1.18-arm64.zip",
+      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-0.1.18-arm64.zip",
+      "digest": "sha256:6258ec9b50e7e7cff76aabff9ac3cc2213391f757f06f541cd3331b7b860142d"
     },
     {
       "name": "T3-Code-arm64.AppImage",
-      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-arm64.AppImage",
-      "digest": "sha256:1fdafc664f8dc47089733c3b4675d2fddd19a0b0745d7a29fda8e1c681eea17d"
+      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-arm64.AppImage",
+      "digest": "sha256:e665236e114e9917ac4be5b6b85ee13cc889b50e05fa5e62dda6b0d0f36e4dea"
     },
     {
       "name": "T3-Code-x86_64.AppImage",
-      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-x86_64.AppImage",
-      "digest": "sha256:95b89aa63ab319dca5c8179750d07d23b8fbc1ee0d5069101e7a40997e9269c4"
+      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-x86_64.AppImage",
+      "digest": "sha256:763559cd32832d1b64bbe29feecfdacb300a4bc51b1a2794e177c458f1c1f68c"
     },
     {
-      "name": "t3-0.1.17-darwin-arm64.tar.gz",
-      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-darwin-arm64.tar.gz",
-      "digest": "sha256:602fd5e77515e30f04c9f1b08b7e2ea6f4a1cd8a32b4f375d0d669dd030f8cec"
+      "name": "t3-0.1.18-darwin-arm64.tar.gz",
+      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/t3-0.1.18-darwin-arm64.tar.gz",
+      "digest": "sha256:87f84d2fcce6ddc3bada3373bb32fac216892310a6b7e8891f6f2cbe4090f26d"
     },
     {
-      "name": "t3-0.1.17-linux-arm64.tar.gz",
-      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-arm64.tar.gz",
-      "digest": "sha256:16e3f22dcad0a3263d8c8908961ab085a7ccdfcbc69abd9400f262a7def0f931"
+      "name": "t3-0.1.18-linux-arm64.tar.gz",
+      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/t3-0.1.18-linux-arm64.tar.gz",
+      "digest": "sha256:2ca70437fa3e5ab01db0c9f97a8d4a8e9cd5f774815522816536f1ba6ed09bb5"
     },
     {
-      "name": "t3-0.1.17-linux-x64.tar.gz",
-      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-x64.tar.gz",
-      "digest": "sha256:bf4f5fb427ccc44d980f67884252febc8f34f5902ac07734c1cac2b2b33f332e"
+      "name": "t3-0.1.18-linux-x64.tar.gz",
+      "browser_download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/t3-0.1.18-linux-x64.tar.gz",
+      "digest": "sha256:f0e117ca1fd9319a6161db432f99db7f51ef26d59e1efdb5dd3001eab97f75b2"
     }
   ]
 }
