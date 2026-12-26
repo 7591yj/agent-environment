@@ -1,0 +1,4 @@
+interface:
+  display_name: "Efficient Builds"
+  short_description: "Reuse trusted Nix shells and isolate Rust builds"
+  default_prompt: "Use $efficient-builds to run the relevant checks in this worktree."

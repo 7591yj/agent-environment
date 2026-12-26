@@ -102,6 +102,8 @@ in
         enableAll = false;
         enable = [
           "nix-best-practices"
+          "efficient-builds"
+          "run-on-aspen"
           "frontend-design"
           "agents-sdk"
           "cf-cli"
